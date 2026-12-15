@@ -4,7 +4,7 @@
 
 
 - I have multiple smaller projects every now and then, but my main project is my **Homelab**,
-- I'm a student in **year 11** at a school specialising in CS looking forwards to getting my Abitur (the highest school diploma before university in Germany),
+- I'm a student in **11th grade** at a school specialising in CS looking forwards to getting my Abitur (the highest school diploma before university in Germany),
 - I'm currently learning **HTML** and **Java** in school, with things like **Assembly** and **Networking** coming in the near future,
 - Besides that, I know some **Python** and **Arduino** basics,
 - I enjoy playing video games (especially Beatsaber), listening to music, hanging out with friends and a nice walk Downtown,
